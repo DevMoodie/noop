@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/logo-v3.png" alt="NOOP" width="72">
+  <img src="docs/assets/icon.png" alt="NOOP" width="88">
 </p>
 
 <h1 align="center">NOOP</h1>
@@ -7,6 +7,14 @@
 <p align="center"><b>Your strap. Your data. Your machine. Offline, on-device, no cloud.</b></p>
 
 NOOP reads a WHOOP 4.0, 5.0 or MG strap you own directly over Bluetooth and keeps everything in a local database on your device. No account, no server, no telemetry. It runs on iPhone, Mac and Android.
+
+<p align="center">
+  <img src="docs/assets/shot-today.png" alt="Today" width="200">
+  <img src="docs/assets/shot-menu.png" alt="The + menu: Add Activity, Strength Trainer, Start Activity" width="200">
+  <img src="docs/assets/shot-strength.png" alt="Strength Trainer, live" width="200">
+  <img src="docs/assets/shot-sleep.png" alt="Sleep" width="200">
+</p>
+<p align="center"><sub>Today, the + menu, Strength Trainer and Sleep on iPhone, with demo data.</sub></p>
 
 ## This fork
 
