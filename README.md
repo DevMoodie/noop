@@ -27,6 +27,7 @@ A personal build of [ParthJadhav/noop](https://github.com/ParthJadhav/noop). `ma
 | Start Activity, Strength Trainer and mark sliders | [#13](https://github.com/ParthJadhav/noop/pull/13) |
 | Copy: two sentences at most | [#11](https://github.com/ParthJadhav/noop/pull/11) |
 | Scroll stutter fix on Trends and Sleep | [#12](https://github.com/ParthJadhav/noop/pull/12) |
+| Charts: honest gaps, weekly averages, a Deep Timeline that reads | [#14](https://github.com/ParthJadhav/noop/pull/14) |
 | Android: WHOOP 5/MG history decoding | [#10](https://github.com/ParthJadhav/noop/pull/10) |
 | Apple Health sleep export, by BLABLA1000gg | [#4](https://github.com/ParthJadhav/noop/pull/4) |
 | Garmin export import fix, by endvater | [#6](https://github.com/ParthJadhav/noop/pull/6) |
