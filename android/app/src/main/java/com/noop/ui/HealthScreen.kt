@@ -772,7 +772,7 @@ private fun HealthHeroVessel(
             value = value,
             format = format,
             style = NoopType.number(numberSp, weight = FontWeight.Bold),
-            color = Color.White,
+            color = Palette.textPrimary,
             modifier = Modifier.clearAndSetSemantics {},
         )
     }
